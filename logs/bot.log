@@ -1,0 +1,4 @@
+2026-05-08 13:50:41,685 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-08 13:50:42,729 - ERROR - APIError(code=-2014): API-key format invalid.
+2026-05-08 14:01:46,115 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-08 14:01:46,115 - ERROR - API Secret required for private endpoints
